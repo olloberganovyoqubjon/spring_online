@@ -10,4 +10,11 @@ public class MongoJavaApplication {
         SpringApplication.run(MongoJavaApplication.class, args);
     }
 
+
+
+
+
+
+
+
 }
